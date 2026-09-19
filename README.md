@@ -1,6 +1,6 @@
 # 2D Trajectory Line
 
-A real-time trajectory prediction and visualization tool for 2D platformer jumps — calculates and draws the player's projected jump arc, assuming forward movement is held for the full duration of the jump.
+A real-time trajectory prediction and visualization tool for 2D platformer jumps. Godot calculates and draws the player's projected jump arc, assuming forward movement is held for the full duration of the jump.
 
 ## Overview
 
