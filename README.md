@@ -28,5 +28,11 @@ Each sampled point is plotted to form the visible arc.
 
 ### Running the project
 1. Open Godot 4.3
-2. Browse and add the project to the project menu
-3. Select the 2D Trajectory Line project in the project menu to load it 
+2. Select ``Import Existing Project`` Then browse and add the project to the project menu
+3. When prompted select the ``Import and Edit`` to begin loading the project
+4. Click the play button on the top right of the screen to execute the app
+
+Preview
+-----
+<img width="1144" height="636" alt="Trajectory Line Demo" src="https://github.com/user-attachments/assets/92ba9acd-4e00-43fd-87f7-0811846515cb" />
+
