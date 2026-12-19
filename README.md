@@ -24,4 +24,9 @@ Each sampled point is plotted to form the visible arc.
 ## Getting Started
 
 ### Prerequisites
-- [Godot Engine 4.3](https://godotengine.org/download) 
+- [Godot Engine 4.3](https://godotengine.org/download)
+
+### Running the project
+1. Open Godot 4.3
+2. Browse and add the project to the project menu
+3. Select the 2D Trajectory Line project in the project menu to load it 
